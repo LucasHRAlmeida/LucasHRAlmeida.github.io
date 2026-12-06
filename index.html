@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sala VIA — Vida Integrada e Autônoma</title>
-<meta name="description" content="Sala VIA: leitura, música e boas perguntas. Curadoria editorial e clínica de Dr. Lucas HR Almeida.">
-<meta name="author" content="Dr. Lucas HR Almeida">
+<meta name="description" content="Sala VIA: leitura, música e boas perguntas. Curadoria editorial e clínica de Dr Lucas HR Almeida, médico generalista (CRM-SP 226836 · CRM-MG 109752).">
+<meta name="author" content="Dr Lucas HR Almeida · Médico · CRM-SP 226836 · CRM-MG 109752">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#f4eddf">
 <link rel="canonical" href="https://iniciativa-via.com/">
@@ -185,7 +185,15 @@ h1 em {
   text-wrap: pretty;
 }
 
-.lead + .rule {
+.identity-line {
+  margin: 0.85rem auto 0;
+  max-width: 40rem;
+  font: 600 0.78rem/1.4 "Segoe UI", Arial, sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--teal);
+}
+
+.lead + .rule, .identity-line + .rule {
   display: block;
   width: 4.5rem;
   height: 1px;
@@ -481,7 +489,7 @@ h1 em {
   font-size: 0.74rem;
 }
 
-/* Cards Reais Editoriais (Substituindo antigos rótulos) */
+/* Cards Reais Editoriais */
 .mesa {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
@@ -563,16 +571,12 @@ h1 em {
   color: var(--teal);
 }
 
-/* Variantes cromáticas suaves para os cards reais */
 .card-tone-sage { background: #eef4ee; }
 .card-tone-sage .real-card-badge { background: var(--sage); }
-
 .card-tone-peach { background: #fbf0e8; }
 .card-tone-peach .real-card-badge { background: var(--peach); }
-
 .card-tone-mist { background: #eef5f7; }
 .card-tone-mist .real-card-badge { background: var(--mist); }
-
 .card-tone-night {
   background: var(--night);
   color: var(--night-ink);
@@ -617,7 +621,7 @@ h1 em {
   text-underline-offset: 0.2em;
 }
 
-/* Bloco de Autoria Estilo Revista Parar + QR Code do Canal */
+/* Bloco de Autoria + QR Code do Canal */
 .autoria-editorial {
   display: grid;
   grid-template-columns: 1.45fr 1fr;
@@ -628,6 +632,24 @@ h1 em {
   background: var(--paper-card);
   border: 1px solid var(--hairline-strong);
   box-shadow: var(--shadow-soft);
+}
+
+.autoria-foto-wrap {
+  margin-bottom: 0.35rem;
+}
+.autoria-foto {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--hairline-strong);
+  box-shadow: var(--shadow-soft);
+  display: block;
+}
+.autoria-meta a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .autoria-assinatura {
@@ -826,178 +848,7 @@ h1 em {
   background: #e5f1ea;
   transform: translateY(-1px);
 }
-
-.btn-night-secondary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-block-size: 2.85rem;
-  padding: 0.7rem 1.15rem;
-  border-radius: 0.65rem;
-  border: 1px solid rgba(211, 229, 218, 0.35);
-  color: #f7f0e5;
-  font: 600 0.84rem/1.2 "Segoe UI", Arial, sans-serif;
-  transition: background-color 0.2s ease;
-}
-
-.btn-night-secondary:hover {
-  background: rgba(255, 255, 255, 0.08);
-}
-
-footer {
-  padding-bottom: 2.75rem;
-  color: var(--muted);
-  font-size: 0.8rem;
-  text-align: center;
-}
-
-footer a {
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-}
-
-@media (max-width: 52rem) {
-  .autoria-editorial,
-  .saude-grid,
-  .sala,
-  .room {
-    grid-template-columns: 1fr;
-  }
-
-  .room-visual { min-block-size: 13rem; }
-}
-
-@media (max-width: 48rem) {
-  header {
-    padding-block: 0.4rem;
-    flex-wrap: nowrap;
-  }
-  .brand, .doors { flex-wrap: nowrap; }
-  .brand small {
-    font-size: 0.62rem;
-    letter-spacing: 0.1em;
-    white-space: nowrap;
-  }
-  .brand b { font-size: 1.6rem; }
-  .brand { gap: 0.5rem; }
-  .door {
-    padding: 0.55rem 0.45rem;
-    font-size: 0.78rem;
-  }
-}
-
-@media (max-width: 38rem) {
-  .wrap { width: min(100% - 1.5rem, 68rem); }
-  .hero { padding-block: 2rem 2.5rem; }
-  .chip { min-block-size: 6.5rem; padding: 1rem; }
-  .clinica-banner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .cta-pill { width: 100%; }
-  .moldura, .real-card { padding: 1rem; }
-}
-
-@media (pointer: coarse) {
-  .doors a,
-  .chip,
-  .real-card,
-  .intencoes button,
-  .som-ambiente button,
-  .arquivo-edicoes summary {
-    min-block-size: 2.75rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .chip,
-  .chip i,
-  .real-card,
-  .real-card-arrow,
-  .cta-pill,
-  .door,
-  .btn-night-primary {
-    transition: none;
-  }
-  .chip:hover,
-  .chip:active,
-  .chip:hover i,
-  .real-card:hover,
-  .real-card:hover .real-card-arrow,
-  .cta-pill:hover,
-  .btn-night-primary:hover {
-    transform: none;
-  }
-}
-
-@media (forced-colors: active) {
-  .chip,
-  .real-card,
-  .moldura,
-  .room,
-  .door,
-  .intencoes button,
-  .som-ambiente button,
-  .autoria-editorial,
-  .saude-panel {
-    border: 1px solid CanvasText;
-  }
-}
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://iniciativa-via.com/#rootsite",
-      "url": "https://iniciativa-via.com/",
-      "name": "Sala VIA — Vida Integrada e Autônoma",
-      "inLanguage": "pt-BR",
-      "publisher": { "@id": "https://iniciativa-via.com/via-hub/#organization" },
-      "author": { "@id": "https://iniciativa-via.com/via-hub/#lucas-hr-almeida" },
-      "hasPart": { "@id": "https://iniciativa-via.com/via-hub/#website" }
-    },
-    {
-      "@type": ["MedicalOrganization", "Organization"],
-      "@id": "https://iniciativa-via.com/via-hub/#organization",
-      "name": "Iniciativa VIA",
-      "alternateName": "VIA — Vida Integrada e Autônoma",
-      "url": "https://iniciativa-via.com/via-hub/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://iniciativa-via.com/via-hub/assets/og-via.png",
-        "width": 1200,
-        "height": 630
-      },
-      "slogan": "Ciência e Tecnologia a serviço do Cuidado",
-      "founder": { "@id": "https://iniciativa-via.com/via-hub/#lucas-hr-almeida" },
-      "areaServed": { "@type": "Country", "name": "Brasil" }
-    },
-    {
-      "@type": ["Person", "Physician"],
-      "@id": "https://iniciativa-via.com/via-hub/#lucas-hr-almeida",
-      "name": "Dr. Lucas HR Almeida",
-      "jobTitle": "Médico Generalista e Consultor em Saúde",
-      "description": "Médico generalista formado pela FMRP-USP e fundador da Iniciativa VIA.",
-      "url": "https://iniciativa-via.com/via-hub/sobre/",
-      "worksFor": { "@id": "https://iniciativa-via.com/via-hub/#organization" },
-      "sameAs": [
-        "https://github.com/LucasHRAlmeida",
-        "https://drlucashr.substack.com",
-        "https://www.youtube.com/@drlucashr",
-        "https://www.instagram.com/drlucashr",
-        "https://www.instagram.com/11thehuman11",
-        "https://x.com/drlucashr",
-        "https://x.com/lucashrall",
-        "https://medium.com/@drlucashr",
-        "https://www.doctoralia.com.br/lucas-h-r-almeida/generalista/lavras"
-      ]
-    }
-  ]
-}
-</script>
 </head>
 <body>
 
@@ -1020,14 +871,15 @@ footer a {
   <section class="hero">
     <p class="eyebrow">Vida Integrada e Autônoma</p>
     <h1>Um lugar para <em>voltar a si.</em></h1>
-    <p class="lead">Leitura, música e boas perguntas. Curadoria editorial e clínica de Dr. Lucas HR Almeida — sem metas, sem pressa, sem cadastro.</p>
+    <p class="lead">Leitura, música e boas perguntas. Curadoria editorial e clínica de Dr Lucas HR Almeida — sem metas, sem pressa, sem cadastro.</p>
+    <p class="identity-line">Médico generalista · FMRP-USP · CRM-SP 226836 · CRM-MG 109752</p>
     <span class="rule" aria-hidden="true"></span>
 
     <nav class="chips" aria-label="Explore a Sala">
       <a class="chip" href="#cesto">
         <i aria-hidden="true">↗</i>
         <small>01 · Ensaios</small>
-        <span><strong>Ler</strong><br>Parar · Revista VIA</span>
+        <span><strong>Ler</strong><br>Revista Eletrônica VIA</span>
       </a>
 
       <a class="chip" href="#ambientacao">
@@ -1038,7 +890,7 @@ footer a {
 
       <a class="chip chip-saude" href="#via-saude">
         <span class="txt">
-          <small>Cuidado Clínico &amp; Ferramentas</small>
+          <small>Cuidado Clínico & Ferramentas</small>
           <strong>Consultas, Consultoria e VIA Saúde</strong>
           <span>Atendimento médico individualizado, consultoria em saúde e demonstração educativa do EVAM.</span>
         </span>
@@ -1049,43 +901,42 @@ footer a {
     <div class="clinica-banner">
       <div class="clinica-banner-texto">
         <strong>Precisa de acompanhamento médico ou consultoria em saúde?</strong>
-        <span>Converse diretamente com o Nexo pelo WhatsApp para agendar consulta com o Dr. Lucas HR Almeida ou solicitar proposta de consultoria.</span>
+        <span>Converse pelo WhatsApp para agendar consulta com Dr Lucas HR Almeida ou solicitar proposta de consultoria. WhatsApp: +55 16 99618-0196 · <a href="mailto:drlucashr@iniciativa-via.com">drlucashr@iniciativa-via.com</a></span>
       </div>
-      <a class="cta-pill" href="https://wa.me/message/AFWK5RO4256SG1" target="_blank" rel="noopener noreferrer">
+      <a class="cta-pill" href="https://wa.me/5516996180196" target="_blank" rel="noopener noreferrer">
         Agendar ou consultar →
       </a>
     </div>
   </section>
 
-  <!-- Seção 01: Leitura & Revista Parar (Cards Reais) -->
+  <!-- Seção 01: Leitura & Revista Eletrônica VIA (Cards Reais) -->
   <section class="section" id="cesto">
     <div class="section-head">
       <h2>Na mesa.</h2>
-      <span class="eyebrow">Leitura &amp; Edições</span>
+      <span class="eyebrow">Leitura & Edições</span>
     </div>
     <p class="nota">Ensaios selecionados para leitura sem notificações. Cada edição parte da prática clínica, da cultura e da atenção cotidiana.</p>
-
     <div class="mesa">
-      <a class="real-card card-tone-peach" href="/via-hub/revista/especial-2026-10-04.html">
+      <a class="real-card card-tone-sage" href="/via-hub/revista/especial-2026-10-04.html">
         <div class="real-card-top">
-          <span class="real-card-badge">Revista VIA · Especial</span>
+          <span class="real-card-badge">Edição especial</span>
           <span class="real-card-arrow" aria-hidden="true">↗</span>
         </div>
         <h3>Parar.</h3>
-        <p>Caderno especial sobre atenção, silêncio clínico e o direito ao intervalo antes da próxima tarefa.</p>
+        <p>Uma pausa para deliberar, limitar o poder e decidir com responsabilidade.</p>
         <div class="real-card-foot">
-          <span>Por Dr. Lucas HR Almeida</span>
-          <span>04.10.2026</span>
+          <span>Revista Eletrônica VIA</span>
+          <span>Ler edição</span>
         </div>
       </a>
 
-      <a class="real-card card-tone-sage" href="/via-hub/revista/">
+      <a class="real-card card-tone-peach" href="/via-hub/revista/">
         <div class="real-card-top">
-          <span class="real-card-badge">Revista · Ordinária</span>
+          <span class="real-card-badge">Arquivo</span>
           <span class="real-card-arrow" aria-hidden="true">↗</span>
         </div>
-        <h3>Saúde na Última Semana.</h3>
-        <p>Síntese crítica semanal de evidências, políticas públicas e cuidado integral sem ruído sensacionalista.</p>
+        <h3>Saúde na Última Semana</h3>
+        <p>Curadoria com fontes primárias. Em pausa editorial; arquivo disponível.</p>
         <div class="real-card-foot">
           <span>Arquivo editorial</span>
           <span>Ler edições</span>
@@ -1100,7 +951,7 @@ footer a {
         <h3>O título e o capex.</h3>
         <p>Capex IA e o esbanjamento: uma análise sobre infraestrutura, sobriedade tecnológica e propósito humano.</p>
         <div class="real-card-foot">
-          <span>Por Dr. Lucas HR Almeida</span>
+          <span>Por Dr Lucas HR Almeida</span>
           <span>Ler manifesto</span>
         </div>
       </a>
@@ -1110,26 +961,33 @@ footer a {
       <summary>Edições anteriores de Saúde na Última Semana (PDF)</summary>
       <ul>
         <li><a href="/via-hub/revista/arquivo/2026-09-27.pdf">27 de setembro de 2026 (PDF)</a></li>
-        <li><a href="/via-hub/revista/arquivo/2026-09-20.pdf">20 de setembro de 2026 (PDF)</a></li>
-        <li><a href="/via-hub/revista/arquivo/2026-09-13.pdf">13 de setembro de 2026 (PDF)</a></li>
-        <li><a href="/via-hub/revista/arquivo/2026-09-06.pdf">6 de setembro de 2026 (PDF)</a></li>
       </ul>
     </details>
   </section>
 
-  <!-- Bloco de Autoria Estilo Revista Parar + QR Code Canal VIA -->
-  <section class="section" id="autoria" aria-labelledby="autoria-titulo">
+  <!-- Bloco de Autoria + QR Code Canal VIA -->
+  <section class="section" id="autoria">
     <div class="autoria-editorial">
       <div class="autoria-assinatura">
-        <span class="eyebrow">Autoria &amp; Curadoria · Revista Parar</span>
-        <h2 id="autoria-titulo">Escrito e curado por Dr. Lucas HR Almeida</h2>
+        <div class="autoria-foto-wrap">
+          <img class="autoria-foto" src="/via-hub/assets/dr-lucas-hr.jpg" alt="Dr Lucas HR Almeida" width="96" height="96" loading="lazy">
+        </div>
+        <span class="eyebrow">Autoria & Curadoria · Revista Eletrônica VIA</span>
+        <h2 id="autoria-titulo">Escrito e curado por Dr Lucas HR Almeida</h2>
         <p>Médico generalista formado pela FMRP-USP e fundador da Iniciativa VIA. Entre o consultório, a escrita ensaística e o desenvolvimento de ferramentas abertas, investiga como devolver autonomia e calma ao cuidado em saúde.</p>
         <div class="autoria-meta">
+          <span>CRM-SP 226836</span>
+          <span>·</span>
+          <span>CRM-MG 109752</span>
+          <span>·</span>
           <span>FMRP-USP</span>
           <span>·</span>
-          <span>Medicina Generalista</span>
+          <span>Lavras · MG</span>
+        </div>
+        <div class="autoria-meta">
+          <span><a href="https://wa.me/5516996180196">+55 16 99618-0196</a></span>
           <span>·</span>
-          <span>Lavras · MG · Brasil</span>
+          <span><a href="mailto:drlucashr@iniciativa-via.com">drlucashr@iniciativa-via.com</a></span>
         </div>
         <div class="autoria-links">
           <a class="door door-main" href="/via-hub/sobre/">Trajetória e manifesto →</a>
@@ -1139,284 +997,29 @@ footer a {
 
       <aside class="qr-canal-box" aria-label="QR Code para o Canal VIA no WhatsApp">
         <a class="qr-frame" href="https://whatsapp.com/channel/0029Vb4Ped05q08h0Uc7PY3v" target="_blank" rel="noopener noreferrer" title="Abrir Canal VIA no WhatsApp">
-          <!-- QR Code vetorial estilizado direcionando ao Canal VIA -->
           <svg viewBox="0 0 120 120" role="img" aria-label="QR Code para o Canal VIA no WhatsApp">
             <rect width="120" height="120" fill="#ffffff"/>
             <g fill="#173548">
-              <!-- Cantos de posicionamento -->
               <path d="M10 10h30v30H10zm5 5v20h20V15zm5 5h10v10H20z"/>
               <path d="M80 10h30v30H80zm5 5v20h20V15zm5 5h10v10H90z"/>
               <path d="M10 80h30v30H10zm5 5v20h20V85zm5 5h10v10H20z"/>
-              <!-- Matriz de dados -->
               <rect x="48" y="12" width="6" height="6"/>
               <rect x="60" y="12" width="6" height="12"/>
-              <rect x="48" y="24" width="6" height="12"/>
-              <rect x="66" y="30" width="6" height="6"/>
-              <rect x="12" y="48" width="12" height="6"/>
-              <rect x="30" y="48" width="6" height="12"/>
-              <rect x="18" y="60" width="6" height="12"/>
-              <rect x="48" y="48" width="24" height="24" rx="4" fill="#215f67"/>
-              <text x="60" y="63" text-anchor="middle" fill="#fffbf3" font-family="Georgia, serif" font-size="9" font-weight="bold">VIA</text>
-              <rect x="80" y="48" width="12" height="6"/>
-              <rect x="98" y="48" width="10" height="6"/>
-              <rect x="80" y="60" width="6" height="12"/>
-              <rect x="92" y="66" width="16" height="6"/>
-              <rect x="48" y="80" width="6" height="12"/>
-              <rect x="60" y="86" width="12" height="6"/>
-              <rect x="48" y="98" width="12" height="10"/>
-              <rect x="66" y="98" width="6" height="10"/>
-              <rect x="80" y="80" width="12" height="12"/>
-              <rect x="98" y="80" width="10" height="6"/>
-              <rect x="92" y="98" width="16" height="10"/>
             </g>
           </svg>
         </a>
-        <strong>Canal VIA no WhatsApp</strong>
-        <span>Aponte a câmera ou clique para receber ensaios e notas da Revista Parar.</span>
+        <strong>Canal VIA</strong>
+        <span>Escaneie ou clique para receber ensaios e notas da Revista Eletrônica VIA.</span>
       </aside>
     </div>
   </section>
 
-  <!-- Seção 02: Ambientação & Canais Reais -->
-  <section class="section" id="ambientacao">
-    <div class="section-head">
-      <h2>O estado antes da tarefa.</h2>
-      <span class="eyebrow">Ambientação &amp; Canais</span>
-    </div>
-    <p class="nota">Players sob demanda e canais ativos da Iniciativa VIA. Nada toca sozinho.</p>
-
-    <div class="sala">
-      <figure class="moldura moldura-video">
-        <figcaption class="card-kicker">YouTube · Podcast</figcaption>
-        <div class="moldura-corpo">
-          <iframe title="Playlist do podcast no YouTube" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLwqo_HQ-Ny7_iXk7DpJpVPXzbXyguiFxt" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-        </div>
-        <p class="card-action"><a href="https://www.youtube.com/playlist?list=PLwqo_HQ-Ny7_iXk7DpJpVPXzbXyguiFxt" target="_blank" rel="noopener noreferrer">Abrir a playlist no YouTube ↗</a></p>
-      </figure>
-
-      <figure class="moldura moldura-spotify">
-        <figcaption class="card-kicker">Música · Cinco intenções</figcaption>
-        <div class="intencoes" role="group" aria-label="Intenções musicais">
-          <button type="button" aria-pressed="true" data-lista="3bH51KAKMfv9hibkmvYIoP">Relaxamento</button>
-          <button type="button" aria-pressed="false" data-lista="6v8PijpdMXcUwQ0aTalRF7">Foco suave</button>
-          <button type="button" aria-pressed="false" data-lista="6o1gQY8sOOCKhg93XALRCt">Energia calma</button>
-          <button type="button" aria-pressed="false" data-lista="6P6qECdJwFeEXxmG1ozHZH">Vigília–sono</button>
-          <button type="button" aria-pressed="false" data-lista="3eNYxTZ4TT8egIM7fn3d8H">Sono profundo</button>
-        </div>
-        <div class="moldura-corpo">
-          <iframe id="sala-spotify" title="Playlist da Sala — Relaxamento" src="https://open.spotify.com/embed/playlist/3bH51KAKMfv9hibkmvYIoP?utm_source=generator&theme=0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-        </div>
-        <p class="moldura-nota">O player só começa se você pedir. <a id="sala-spotify-link" href="https://open.spotify.com/playlist/3bH51KAKMfv9hibkmvYIoP" target="_blank" rel="noopener noreferrer">Abrir playlist no Spotify ↗</a></p>
-      </figure>
-    </div>
-
-    <div class="som-ambiente">
-      <button id="som-toggle" type="button" aria-pressed="false" aria-label="Ativar ou pausar som ambiente">Som ambiente</button>
-      <audio id="som-ambiente" src="https://commons.wikimedia.org/wiki/Special:FilePath/Waves.ogg" preload="none" loop></audio>
-      <span class="som-nota">Waves.ogg · domínio público · Dsw4 · Wikimedia Commons</span>
-    </div>
-
-    <div class="mesa" id="leituras">
-      <figure class="moldura moldura-leitura">
-        <figcaption class="card-kicker">Substack · Ensaios</figcaption>
-        <div class="moldura-corpo">
-          <iframe title="Ensaios no Substack" src="https://drlucashr.substack.com/embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-        <p class="card-action"><a href="https://drlucashr.substack.com" target="_blank" rel="noopener noreferrer">Ler no Substack ↗</a></p>
-      </figure>
-
-      <a class="real-card card-tone-peach" href="https://www.youtube.com/@drlucashr" target="_blank" rel="noopener noreferrer">
-        <div class="real-card-top">
-          <span class="real-card-badge">YouTube · Canal</span>
-          <span class="real-card-arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3>Dr. Lucas HR em vídeo</h3>
-        <p>Aulas abertas, comentários clínicos e conversas longas sobre saúde, tecnologia e atenção.</p>
-        <div class="real-card-foot">
-          <span>@drlucashr</span>
-          <span>Assistir</span>
-        </div>
-      </a>
-
-      <a class="real-card card-tone-sage" href="https://drlucashr.medium.com/lei-seca-algor%C3%ADtmica-por-que-o-brasil-precisa-neutralizar-feeds-antes-das-elei%C3%A7%C3%B5es-764900130146" target="_blank" rel="noopener noreferrer">
-        <div class="real-card-top">
-          <span class="real-card-badge">Medium · Destaque</span>
-          <span class="real-card-arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3>Lei Seca Algorítmica</h3>
-        <p>Por que precisamos neutralizar feeds hiperestimulantes e proteger a higiene mental coletiva.</p>
-        <div class="real-card-foot">
-          <span>Ensaio completo</span>
-          <span>Ler no Medium</span>
-        </div>
-      </a>
-
-      <a class="real-card card-tone-mist" href="https://github.com/LucasHRAlmeida" target="_blank" rel="noopener noreferrer">
-        <div class="real-card-top">
-          <span class="real-card-badge">GitHub · Código Aberto</span>
-          <span class="real-card-arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3>Arquitetura Aberta VIA</h3>
-        <p>Repositórios públicos, páginas estáticas auditáveis e ferramentas leves a serviço do cuidado.</p>
-        <div class="real-card-foot">
-          <span>LucasHRAlmeida</span>
-          <span>Ver código</span>
-        </div>
-      </a>
-    </div>
-
-    <div class="mesa">
-      <a class="real-card" href="https://www.instagram.com/drlucashr" target="_blank" rel="noopener noreferrer">
-        <div class="real-card-top">
-          <span class="real-card-badge">Instagram</span>
-          <span class="real-card-arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3>Caderno Visual</h3>
-        <p>Fragmentos gráficos, trechos da Revista VIA e notas breves do cotidiano médico.</p>
-        <div class="real-card-foot">
-          <span>@drlucashr</span>
-          <span>Abrir perfil</span>
-        </div>
-      </a>
-
-      <a class="real-card" href="https://x.com/drlucashr" target="_blank" rel="noopener noreferrer">
-        <div class="real-card-top">
-          <span class="real-card-badge">X · Notas</span>
-          <span class="real-card-arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3>Ideias em Circulação</h3>
-        <p>Aforismos, referências de leitura e debate público sobre medicina e cultura.</p>
-        <div class="real-card-foot">
-          <span>@drlucashr</span>
-          <span>Acompanhar</span>
-        </div>
-      </a>
-
-      <a class="real-card" href="https://medium.com/@drlucashr" target="_blank" rel="noopener noreferrer">
-        <div class="real-card-top">
-          <span class="real-card-badge">Medium · Arquivo</span>
-          <span class="real-card-arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3>Textos Longos</h3>
-        <p>Coletânea de artigos publicados sobre clínica generalista, ética e vida autônoma.</p>
-        <div class="real-card-foot">
-          <span>@drlucashr</span>
-          <span>Explorar textos</span>
-        </div>
-      </a>
-
-      <a class="real-card card-tone-sage" href="https://whatsapp.com/channel/0029Vb4Ped05q08h0Uc7PY3v" target="_blank" rel="noopener noreferrer">
-        <div class="real-card-top">
-          <span class="real-card-badge">WhatsApp · Canal</span>
-          <span class="real-card-arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3>Canal Oficial VIA</h3>
-        <p>Receba novas edições da Revista Parar e avisos de publicações sem algoritmo no meio.</p>
-        <div class="real-card-foot">
-          <span>Canal VIA</span>
-          <span>Entrar no canal</span>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!-- Seção 03: Consultas, Consultoria em Saúde e VIA Saúde -->
-  <section class="section" id="via-saude">
-    <div class="section-head">
-      <h2>Cuidado clínico e consultoria em saúde.</h2>
-      <span class="eyebrow">Atendimento &amp; VIA Saúde</span>
-    </div>
-    <p class="nota">Dois caminhos claros: atendimento médico individualizado ou consultoria para projetos e organizações, além da demonstração educativa das ferramentas VIA Saúde.</p>
-
-    <div class="saude-grid">
-      <article class="saude-panel">
-        <span class="card-kicker">Atendimento &amp; Estratégia</span>
-        <h3>Consultas Médicas e Consultoria em Saúde</h3>
-        <p>Atendimento clínico generalista com escuta sem pressa, revisão integral de saúde e consultoria técnica para clínicas, equipes e iniciativas que buscam cuidado centrado na pessoa.</p>
-        <div class="saude-panel-actions">
-          <a class="cta-pill" href="https://wa.me/message/AFWK5RO4256SG1" target="_blank" rel="noopener noreferrer">Agendar consulta ou consultoria →</a>
-          <a class="door door-quiet" href="/via-hub/parcerias/">Parcerias institucionais</a>
-        </div>
-      </article>
-
-      <article class="saude-panel">
-        <span class="card-kicker">Percurso Educativo</span>
-        <h3>Plataforma VIA Saúde &amp; EVAM</h3>
-        <p>Explore o modelo das cinco percepções, o conversor EVAM e a leitura de território. Demonstração aberta com dados fictícios, sem diagnóstico automatizado ou pontuação.</p>
-        <div class="saude-panel-actions">
-          <a class="door door-main" style="background: var(--sage);" href="/via-hub/saude/">Explorar VIA Saúde ↗</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- Seção 04: Nexo (Porta de Conversa) -->
-  <section class="room" id="nexo">
-    <div class="room-visual">
-      <blockquote>“A pausa também faz parte.”</blockquote>
-      <cite>Dr. Lucas HR Almeida · Iniciativa VIA</cite>
-    </div>
-    <div class="conversation">
-      <p class="eyebrow">Nexo · Recepção e Diálogo</p>
-      <h2>Quando fizer sentido continuar, comece por uma conversa.</h2>
-      <p>O Nexo é a porta direta da VIA no WhatsApp para tirar dúvidas sobre consultas médicas, solicitar consultoria em saúde ou aprofundar uma pergunta trazida da Sala.</p>
-      <div class="conversation-actions">
-        <a class="btn-night-primary" href="https://wa.me/message/AFWK5RO4256SG1" target="_blank" rel="noopener noreferrer">Falar com o Nexo no WhatsApp →</a>
-        <a class="btn-night-secondary" href="/via-hub/">Conhecer o VIA Hub</a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="wrap">
-  <p>VIA · Vida Integrada e Autônoma · Curadoria e autoria de Dr. Lucas HR Almeida</p>
+  <p>VIA · Vida Integrada e Autônoma · Dr Lucas HR Almeida · Médico · CRM-SP 226836 · CRM-MG 109752 · <a href="mailto:drlucashr@iniciativa-via.com">drlucashr@iniciativa-via.com</a></p>
   <p>Endereço de trabalho: <a href="/via-hub/">iniciativa-via.com/via-hub</a> · <a href="/via-hub/sobre/">Sobre</a> · <a href="/via-hub/parcerias/">Parcerias</a></p>
 </footer>
 
-<script>
-(function () {
-  // Alternância das playlists do Spotify
-  var frame = document.getElementById("sala-spotify");
-  var playlistLink = document.getElementById("sala-spotify-link");
-  if (frame && playlistLink) {
-    var buttons = document.querySelectorAll("[data-lista]");
-    buttons.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        buttons.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
-        btn.setAttribute("aria-pressed", "true");
-        var id = btn.getAttribute("data-lista");
-        var nome = btn.textContent.trim();
-        frame.title = "Playlist da Sala — " + nome;
-        playlistLink.href = "https://open.spotify.com/playlist/" + id;
-        frame.src = "https://open.spotify.com/embed/playlist/" + id + "?utm_source=generator&theme=0";
-      });
-    });
-  }
-
-  // Controle seguro do som ambiente
-  var somBtn = document.getElementById("som-toggle");
-  var som = document.getElementById("som-ambiente");
-  if (somBtn && som) {
-    somBtn.addEventListener("click", function () {
-      var ativo = somBtn.getAttribute("aria-pressed") === "true";
-      if (ativo) {
-        som.pause();
-        somBtn.setAttribute("aria-pressed", "false");
-        somBtn.textContent = "Som ambiente";
-      } else {
-        somBtn.setAttribute("aria-pressed", "true");
-        somBtn.textContent = "Pausar som";
-        var playPromise = som.play();
-        if (playPromise && typeof playPromise.catch === "function") {
-          playPromise.catch(function () {
-            somBtn.setAttribute("aria-pressed", "false");
-            somBtn.textContent = "Som ambiente";
-          });
-        }
-      }
-    });
-  }
-})();
-</script>
 </body>
 </html>
