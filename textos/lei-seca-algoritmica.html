@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lei Seca Algorítmica — Na mesa da Sala VIA</title>
+<meta name="description" content="Por que o Brasil precisa neutralizar feeds antes das eleições. Ensaio de Dr Lucas HR Almeida, espelhado na Sala VIA a partir do original no Medium.">
+<meta name="author" content="Dr Lucas HR Almeida">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f4eddf">
+<link rel="canonical" href="https://iniciativa-via.com/textos/lei-seca-algoritmica.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Iniciativa VIA">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://iniciativa-via.com/textos/lei-seca-algoritmica.html">
+<meta property="og:title" content="Lei Seca Algorítmica — Dr Lucas HR Almeida">
+<meta property="og:description" content="Por que o Brasil precisa neutralizar feeds antes das eleições.">
+<meta property="og:image" content="https://iniciativa-via.com/via-hub/assets/og-via.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","@id":"https://iniciativa-via.com/textos/lei-seca-algoritmica.html#ensaio","mainEntityOfPage":"https://iniciativa-via.com/textos/lei-seca-algoritmica.html","headline":"Lei Seca Algorítmica: Por Que o Brasil Precisa Neutralizar Feeds Antes das Eleições","datePublished":"2025-12-05","dateModified":"2025-12-05","inLanguage":"pt-BR","keywords":["eleições","soberania digital","democracia digital"],"author":{"@type":"Person","@id":"https://iniciativa-via.com/via-hub/#lucas-hr-almeida","name":"Dr Lucas HR Almeida"},"publisher":{"@type":"Organization","name":"Iniciativa VIA — Vida Integrada e Autônoma","url":"https://iniciativa-via.com/"},"isBasedOn":"https://drlucashr.medium.com/lei-seca-algor%C3%ADtmica-por-que-o-brasil-precisa-neutralizar-feeds-antes-das-elei%C3%A7%C3%B5es-764900130146","image":"https://iniciativa-via.com/via-hub/assets/og-via.png"}
+</script>
+<style>
+:root {
+  --paper: #f4eddf;
+  --paper-card: #fffbf3;
+  --ink: #173548;
+  --muted: #4b6170;
+  --teal: #215f67;
+  --sage: #d8e5d9;
+  --hairline: rgba(23, 53, 72, 0.11);
+  --hairline-strong: rgba(23, 53, 72, 0.22);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.58 Georgia, "Times New Roman", serif;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+a:focus-visible {
+  outline: 0.2rem solid #176e7e;
+  outline-offset: 0.2rem;
+}
+
+.wrap {
+  width: min(100% - 2rem, 68rem);
+  margin-inline: auto;
+}
+
+.top {
+  background: #f8f2e7;
+  border-bottom: 1px solid var(--hairline);
+}
+
+header {
+  min-block-size: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.brand b {
+  font: 2rem/1 Georgia, serif;
+  letter-spacing: -0.06em;
+}
+
+.brand small,
+.eyebrow,
+.nota-espelho,
+footer,
+.door {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.brand small {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.doors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+
+.door {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 0.55rem;
+  transition: background-color 0.2s ease;
+}
+
+.door:hover { background: var(--sage); }
+.door-main { color: var(--teal); }
+.door-quiet { color: var(--ink); }
+
+/* Ensaio */
+.ensaio {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding-block: clamp(2rem, 5.5vw, 4.5rem) clamp(2.5rem, 5vw, 3.75rem);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--teal);
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0.9rem 0;
+  font-size: clamp(2.1rem, 1.6rem + 2.4vw, 3.4rem);
+  line-height: 1.09;
+  letter-spacing: -0.04em;
+}
+
+.lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.28rem);
+  text-wrap: pretty;
+}
+
+.assinatura-topo {
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font: 0.85rem/1.5 "Segoe UI", Arial, sans-serif;
+}
+
+.rule {
+  display: block;
+  width: 4.5rem;
+  height: 1px;
+  margin: 2rem 0;
+  border: 0;
+  background: var(--hairline-strong);
+}
+
+.corpo { font-size: 1.08rem; line-height: 1.7; }
+
+.corpo h2 {
+  margin: 2.5rem 0 0.75rem;
+  font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.7rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.corpo p,
+.corpo ul,
+.corpo ol { margin: 0 0 1.1rem; }
+
+.corpo ul,
+.corpo ol { padding-inline-start: 1.4rem; }
+
+.corpo li + li { margin-top: 0.5rem; }
+
+.corpo strong { font-weight: 700; }
+
+.corpo a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.assinatura {
+  margin: 2.5rem 0 0;
+  font-style: italic;
+}
+
+.nota-espelho {
+  margin: 2.5rem 0 0;
+  padding: 1rem 1.15rem;
+  background: var(--paper-card);
+  border: 1px solid var(--hairline);
+  border-radius: 1rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.nota-espelho a,
+footer a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.nota-espelho a { color: var(--teal); }
+
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  margin-top: 1.5rem;
+  color: var(--teal);
+  font: 600 0.9rem/1.3 "Segoe UI", Arial, sans-serif;
+}
+
+.voltar:hover { text-decoration: underline; text-underline-offset: 0.18em; }
+
+footer {
+  padding-bottom: 2.75rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <header class="wrap"><a class="brand" href="/"><b>VIA</b><small>Sala de Estar</small></a><nav class="doors" aria-label="Portas"><a class="door door-main" href="/via-hub/">VIA Hub</a><a class="door door-quiet" href="/via-hub/sobre/">Sobre</a><a class="door door-quiet" href="/via-hub/parcerias/">Parcerias</a></nav></header>
+</div>
+<main class="wrap">
+<article class="ensaio" aria-labelledby="ensaio-titulo">
+<p class="eyebrow">Na mesa · Ensaio</p>
+<h1 id="ensaio-titulo">Lei Seca Algorítmica: Por Que o Brasil Precisa Neutralizar Feeds Antes das Eleições</h1>
+<p class="lead">Enquanto a Meta flexibiliza políticas de discurso de ódio e desmonta mecanismos de checagem, o Brasil entra em uma zona de vulnerabilidade estrutural. Uma resposta possível exige coragem regulatória — e começa pela soberania algorítmica.</p>
+<p class="assinatura-topo">Dr Lucas HR Almeida · publicado em <time datetime="2025-12-05">5 de dezembro de 2025</time></p>
+<hr class="rule">
+<div class="corpo">
+<h2>Um feed “bêbado” na véspera da eleição</h2>
+<p>Na noite anterior a uma eleição, a Constituição brasileira proíbe a venda de álcool. A medida existe porque decisões importantes não combinam com estados de alteração artificial. Um eleitor precisa de clareza — não de estímulos químicos que distorçam percepção e julgamento.</p>
+<p>Hoje o álcool perdeu o protagonismo. O que realmente “embriaga” a percepção pública são algoritmos operando em velocidade industrial, manipulando semânticas, priorizando ressentimentos e escolhendo o que cada pessoa vê. Alimentam-se de conflitos como se fossem combustível fóssil. E, justo na véspera das eleições — quando o país deveria manter máximo equilíbrio — entram em hiperatividade.</p>
+<p>A analogia é direta: assim como se evita álcool para garantir lucidez, precisamos discutir a neutralização temporária dos algoritmos de recomendação. Uma lei seca algorítmica.</p>
+<p>Não se trata de metáfora gratuita. O contexto internacional recente torna a discussão urgente.</p>
+<h2>A guinada da Meta e a reabilitação do caos moderado</h2>
+<p>Nos últimos meses, a Meta tomou um conjunto de decisões que deslocam o centro gravitacional de suas plataformas:</p>
+<ul>
+  <li><strong>Fim do programa de fact-checking para conteúdos políticos.</strong></li>
+  <li><strong>Afrouxamento explícito das regras para insultos, ataques e manipulações</strong> envolvendo figuras públicas, especialmente políticas.</li>
+  <li><strong>Reaproximação pública entre Mark Zuckerberg e Donald Trump</strong>, celebrada por ambos como alinhamento estratégico.</li>
+</ul>
+<p><strong>Nenhuma dessas mudanças exige teorias conspiratórias para produzir efeitos concretos</strong>. Elas operam pela lógica conhecida dos sistemas de engajamento: <em>conteúdos mais agressivos, pessimistas ou moralmente provocativos tendem a performar melhor e, portanto, recebem mais distribuição.</em></p>
+<p>Quando uma plataforma que controla boa parte da esfera pública decide que insultos políticos agora são “aceitáveis”, ela não apenas muda uma regra. <strong>Ela redefine o que terá visibilidade nos dias que antecedem uma disputa eleitoral.</strong></p>
+<p>Essa guinada não é abstrata. Ela beneficia especialmente grupos que já dominam a linguagem do conflito performático e das narrativas polarizadoras. A literatura acadêmica sobre o tema é extensa: <strong>discursos de direita radical performam melhor em ecossistemas otimizados para viralização rápida, pois mobilizam medo, indignação e antagonismo — emoções de alto valor para sistemas de recomendação.</strong></p>
+<p><strong>O resultado é quase matemático</strong>: o algoritmo não precisa ter ideologia. Ele só precisa buscar engajamento.</p>
+<p>E engajamento, hoje, tem assinatura política.</p>
+<h2>Brasil: soberania informacional em um tabuleiro que não controlamos</h2>
+<p>Nos EUA, a flexibilização recente da Meta coincide com um momento de recomposição de poder. No Brasil, porém, coincide com uma sequência de episódios que mostram como nossa soberania informacional é vulnerável:</p>
+<ul>
+  <li>Conflitos abertos entre autoridades brasileiras e atores políticos americanos ligados diretamente ao ecossistema digital.</li>
+  <li><strong>Tentativas de autoridades estrangeiras de sancionar o Brasil por decisões internas </strong>relacionadas à moderação de plataformas.</li>
+  <li>Projeção internacional de narrativas políticas nacionais através de redes e influenciadores transnacionais.</li>
+</ul>
+<p>O caso envolvendo Jair Bolsonaro e ministros de tribunais superiores evidenciou que <strong>conflitos institucionais internos ao Brasil podem ser amplificados e instrumentalizados por agendas políticas externas</strong>. Não é necessário atribuir intenção dolosa a nenhuma parte: basta compreender a dinâmica estrutural que organiza o <em>fluxo informacional global.</em></p>
+<p>A <strong><em>soberania algorítmica </em></strong>— a capacidade de um país definir limites para sistemas que influenciam diretamente sua democracia — é a <strong>fronteira regulatória mais importante da década.</strong></p>
+<p><strong>E o Brasil ainda não está preparado.</strong></p>
+<h2>Por que algoritmos são tão eficientes em amplificar o extremismo</h2>
+<p>Algoritmos de recomendação são otimizadores. Eles buscam maximizar tempo de tela, interações e retorno comercial. No processo, tornam-se especialistas em identificar conteúdos que geram respostas emocionais intensas.</p>
+<p><strong>A literatura sobre o funcionamento desses sistemas aponta seus mecanismos característicos:</strong></p>
+<ol>
+  <li>Polaridade emocional gera retenção. Conteúdos de indignação, medo ou raiva produzem loops de atenção mais longos.</li>
+  <li><strong>Simplificações morais viralizam melhor que nuances. A tensão “nós contra eles” opera como atalho cognitivo.</strong></li>
+  <li>Conteúdos moderados sofrem desvantagem estrutural. A exceção vira regra porque o algoritmo não distribui proporcionalmente: ele distribui por performance.</li>
+  <li>A direita radical adotou, há anos, uma estética nativa ao ambiente digital. Velocidade, provocação, ironia, ataque performático. Os sistemas respondem positivamente a esse estilo, independentemente de política.</li>
+</ol>
+<p>Não porque as plataformas “apoiassem” essas ideias, mas porque esse tipo de conteúdo é um produto perfeito para o mecanismo que elas criaram.</p>
+<p><strong>Quando a Meta decide retirar freios, ela cria um ambiente onde o que já era estrutural vira exponencial.</strong></p>
+<h2>Lei seca algorítmica: higiene institucional, não censura</h2>
+<p><strong>A proposta é simples: em uma janela crítica — por exemplo, 72 horas antes da votação — os algoritmos de recomendação são neutralizados</strong>. O feed passa a operar por <em>randomização dentro de um conjunto permitido de conteúdos. </em><strong>Nada é removido; nada é silenciado. Apenas deixa de ser amplificado de forma desigual.</strong></p>
+<p>É uma intervenção mínima em um ecossistema que, hoje, opera como amplificador de assimetrias.</p>
+<p>Não se trata de censura, porque:</p>
+<ul>
+  <li>Nenhum conteúdo permitido pela lei é bloqueado.</li>
+  <li>Não há interferência no discurso dos usuários.</li>
+  <li><strong>A medida é temporária e aplicada apenas em período sensível</strong>.</li>
+  <li><strong>A distribuição se torna neutra, não direcionada.</strong></li>
+</ul>
+<p><strong>É uma política comparável a proibir boca de urna, impedir transporte por partidos no dia da eleição ou restringir venda de álcool: regras que existem para garantir integridade, não para favorecer um lado.</strong></p>
+<p>Neutralizar algoritmos por 72 horas reduz riscos sem alterar o direito de qualquer pessoa se expressar.</p>
+<h2>Como essa política deve ser estruturada — e seus limites</h2>
+<p>Uma política dessa natureza precisa vir acompanhada de salvaguardas sólidas. Entre elas:</p>
+<ul>
+  <li>Base legal clara e específica, <strong>aprovada pelo Congresso Nacional</strong>, definindo gatilhos, limites e sanções.</li>
+  <li><strong>Escopo estritamente temporal</strong>, limitado ao período imediatamente anterior ao pleito.</li>
+  <li><strong>Auditoria independente</strong>, técnica e institucional, garantindo que a neutralização seja aplicada sem manipulação política.</li>
+  <li><strong>Transparência pública</strong>, com relatórios padronizados das plataformas e acesso público aos critérios de neutralização.</li>
+  <li><strong>Mecanismos de contestação jurídica</strong>, permitindo que abusos ou distorções sejam revistos rapidamente.</li>
+</ul>
+<p><strong>É preciso reconhecer, porém, que nenhuma medida isolada resolve o problema. </strong>Neutralizar algoritmos não substitui educação midiática, fiscalização de propaganda irregular, combate a desinformação organizada ou enforcement de leis já existentes.</p>
+<p>A lei seca algorítmica é uma peça — não o tabuleiro inteiro.</p>
+<h2>Integridade eleitoral exige ferramentas à altura do problema</h2>
+<p>O Brasil consolidou, ao longo de décadas, um ritual eleitoral admirado internacionalmente: urna eletrônica auditável, <strong>logística impecável</strong>, segurança jurídica reconhecida.</p>
+<p><strong>Mas enquanto nosso sistema eleitoral avançou, o ambiente digital que o circunda se deteriorou</strong>. A assimetria entre a solidez institucional da urna e a volatilidade institucional dos feeds tornou-se insustentável.</p>
+<p><strong>Deixar algoritmos privados definirem as emoções da véspera eleitoral é entregar a etapa mais delicada de nossa democracia a mecanismos que operam por lógica comercial, não republicana.</strong></p>
+<p>E o cenário internacional, com plataformas se alinhando a agendas políticas específicas, só reforça a urgência.</p>
+<p>Não se trata de responder a um inimigo político. Trata-se de responder a uma estrutura de risco.</p>
+<h2>Soberania algorítmica: a fronteira regulatória do século XXI</h2>
+<p>A soberania nacional do século XX protegia território físico e infraestrutura crítica. A do século XXI precisa proteger também a integridade informacional.</p>
+<p>Isso inclui:</p>
+<ul>
+  <li><strong>capacidade de regular sistemas privados que moldam opinião pública</strong>;</li>
+  <li><strong>mecanismos de transparência</strong> que devolvam previsibilidade ao debate democrático;</li>
+  <li>instrumentos legais para impedir interferências externas, voluntárias ou acidentais, que ameacem a autonomia institucional brasileira.</li>
+</ul>
+<p>A lei seca algorítmica é uma ferramenta simbólica e prática dessa soberania. Envia sinais ao mercado, às plataformas e à comunidade internacional: <strong>o Brasil estabelece limites — e protege suas eleições com rigor equivalente ao de sua urna eletrônica.</strong></p>
+<h2>Conclusão: um chamado à responsabilidade adulta</h2>
+<p>O Brasil está diante de uma decisão estratégica. Ou continua reagindo tardiamente a mudanças unilaterais de empresas globais, ou assume protagonismo regulatório em defesa de sua própria democracia.</p>
+<p><strong>Neutralizar algoritmos por algumas dezenas de horas não resolve tudo, mas elimina um vetor de risco que cresce ano a ano</strong>. É uma medida tecnicamente defensável, juridicamente possível e institucionalmente proporcional.</p>
+<p>Se queremos um processo eleitoral lúcido, previsível e soberano, precisamos começar por <em>onde a percepção pública é moldada hoje: os feeds.</em></p>
+<p>Convoco leitoras e leitores — profissionais de saúde, juristas, pesquisadores, agentes públicos, desenvolvedores, professoras — a <strong>pressionar parlamentares, formular propostas, exigir transparência e colocar a soberania algorítmica no centro da agenda regulatória.</strong></p>
+<p>A democracia brasileira merece, no mínimo, a mesma proteção que damos ao direito de não comprar álcool na véspera do voto.</p>
+<p class="assinatura">Dr Lucas HR — apenas um rapaz, latino americano.</p>
+</div>
+<p class="nota-espelho">Texto espelhado na Sala VIA, sem alteração de conteúdo, para que a leitura não dependa de uma única plataforma. O original está no <a href="https://drlucashr.medium.com/lei-seca-algor%C3%ADtmica-por-que-o-brasil-precisa-neutralizar-feeds-antes-das-elei%C3%A7%C3%B5es-764900130146" rel="noopener noreferrer">Medium</a>.</p>
+<a class="voltar" href="/#leituras">← Voltar à Sala</a>
+</article>
+</main>
+<footer class="wrap">
+  <p>VIA · Vida Integrada e Autônoma · Curadoria e autoria de Dr Lucas HR Almeida</p>
+</footer>
+</body>
+</html>
+
