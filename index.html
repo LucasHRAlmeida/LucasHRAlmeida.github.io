@@ -617,6 +617,25 @@ h1 em {
   text-underline-offset: 0.2em;
 }
 
+/* Mesa reorganizada (21/12/2026): Revista em retângulo longo, Imprensa em preparação, arquivo em estante */
+.revista-destaque { grid-column: 1 / -1; border-color: rgba(31, 95, 91, 0.35); }
+.revista-destaque h3 { font-size: 1.7rem; }
+.revista-destaque p { max-width: 42rem; }
+.card-preparo { background: var(--paper-deep); border: 1px dashed var(--hairline-strong); }
+.card-preparo .real-card-badge { background: var(--paper-card); }
+.card-preparo .real-card-foot { color: var(--muted); }
+.card-preparo:hover { transform: none; box-shadow: var(--shadow-soft); }
+.estante-arquivo { margin-top: 1.4rem; padding: 1.1rem 1.25rem 1rem; border-radius: 0.85rem; background: var(--paper-card); border: 1px solid var(--hairline); }
+.estante-arquivo .estante-rotulo { font: 700 0.66rem/1.2 "Segoe UI", Arial, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.estante-arquivo h3 { margin: 0.35rem 0 0.2rem; font-size: 1.1rem; color: var(--ink); }
+.estante-arquivo p { margin: 0 0 0.85rem; font-size: 0.88rem; line-height: 1.5; color: var(--muted); }
+.lombadas { display: flex; gap: 0.55rem; flex-wrap: wrap; }
+.lombada { flex: 1 1 4.2rem; text-align: center; padding: 0.55rem 0.3rem 0.45rem; background: var(--paper); border: 1px solid var(--hairline); border-bottom: 3px solid var(--hairline-strong); border-radius: 0.4rem 0.4rem 0.2rem 0.2rem; color: var(--ink); text-decoration: none; transition: transform 0.2s ease; }
+.lombada:hover { transform: translateY(-2px); }
+.lombada b { display: block; font-size: 1.15rem; font-weight: 500; }
+.lombada small { font: 600 0.62rem/1.2 "Segoe UI", Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.prateleira { height: 5px; border-radius: 3px; background: var(--hairline-strong); opacity: 0.55; margin-top: 2px; }
+
 /* Bloco de Autoria Estilo Revista Eletrônica VIA + QR Code do Canal */
 .autoria-editorial {
   display: grid;
@@ -1060,11 +1079,23 @@ footer a {
 <div class="section-head"><h2>Na mesa.</h2><span class="eyebrow">Leitura & Edições</span></div>
 <p class="nota">Ensaios selecionados para leitura sem notificações. Cada edição parte da prática clínica, da cultura e da atenção cotidiana.</p>
 <div class="mesa">
-<a class="real-card card-tone-sage" href="/via-hub/revista/especial-2026-10-04.html"><div class="real-card-top"><span class="real-card-badge">Edição especial</span><span class="real-card-arrow" aria-hidden="true">↗</span></div><h3>Parar.</h3><p>Uma pausa para deliberar, limitar o poder e decidir com responsabilidade.</p><div class="real-card-foot"><span>Revista Eletrônica VIA</span><span>Ler edição</span></div></a>
-<a class="real-card card-tone-peach" href="/via-hub/revista/"><div class="real-card-top"><span class="real-card-badge">Arquivo</span><span class="real-card-arrow" aria-hidden="true">↗</span></div><h3>Saúde na Última Semana</h3><p>Curadoria com fontes primárias. Em pausa editorial; arquivo disponível.</p><div class="real-card-foot"><span>Arquivo editorial</span><span>Ler edições</span></div></a>
+<a class="real-card card-tone-sage revista-destaque" href="/via-hub/revista/"><div class="real-card-top"><span class="real-card-badge">Revista · Edição renovada</span><span class="real-card-arrow" aria-hidden="true">↗</span></div><h3>Revista Eletrônica VIA</h3><p>Ensaios da prática clínica, da cultura e da atenção cotidiana — Deus sive natura, método e correções à vista, sem algoritmo no meio.</p><div class="real-card-foot"><span>Edição de 12.12.2026</span><span>Ler a edição</span></div></a>
+<a class="real-card card-tone-peach" href="/via-hub/revista/especial-2026-10-04.html"><div class="real-card-top"><span class="real-card-badge">Edição especial</span><span class="real-card-arrow" aria-hidden="true">↗</span></div><h3>Parar.</h3><p>Uma pausa para deliberar, limitar o poder e decidir com responsabilidade.</p><div class="real-card-foot"><span>Revista Eletrônica VIA</span><span>Ler edição</span></div></a>
 <a class="real-card card-tone-mist" href="/capex-ia-o-esbanjamento/"><div class="real-card-top"><span class="real-card-badge">Manifesto · Ensaio</span><span class="real-card-arrow" aria-hidden="true">↗</span></div><h3>O título e o capex.</h3><p>Capex IA e o esbanjamento: uma análise sobre infraestrutura, sobriedade tecnológica e propósito humano.</p><div class="real-card-foot"><span>Por Dr Lucas HR Almeida</span><span>Ler manifesto</span></div></a>
+<article class="real-card card-preparo" aria-label="Imprensa, em preparação"><div class="real-card-top"><span class="real-card-badge">Imprensa · Em preparação</span></div><h3>Tese, antítese — e a síntese no ar.</h3><p>Dois médicos, duas leituras opostas da mesma notícia. Nenhum dos dois cede; quem decide é você. Em breve, nesta mesa.</p><div class="real-card-foot"><span>Worker Imprensa</span><span>Em breve</span></div></article>
 </div>
-<details class="arquivo-edicoes"><summary>Edições anteriores de Saúde na Última Semana (PDF)</summary><ul><li><a href="/via-hub/revista/arquivo/2026-09-27.pdf">27 de setembro de 2026 (PDF)</a></li></ul></details>
+<div class="estante-arquivo">
+<span class="estante-rotulo">Arquivo editorial</span>
+<h3>Saúde na Última Semana</h3>
+<p>Curadoria com fontes primárias. Setembro de 2026, em pausa — edições guardadas no cesto.</p>
+<div class="lombadas">
+<a class="lombada" href="/via-hub/revista/arquivo/2026-09-06.pdf"><b>06</b><small>set · PDF</small></a>
+<a class="lombada" href="/via-hub/revista/arquivo/2026-09-13.pdf"><b>13</b><small>set · PDF</small></a>
+<a class="lombada" href="/via-hub/revista/arquivo/2026-09-20.pdf"><b>20</b><small>set · PDF</small></a>
+<a class="lombada" href="/via-hub/revista/arquivo/2026-09-27.pdf"><b>27</b><small>set · PDF</small></a>
+</div>
+<div class="prateleira" aria-hidden="true"></div>
+</div>
 </section>
 <section class="section" id="autoria" aria-labelledby="autoria-titulo">
 <div class="autoria-editorial">
