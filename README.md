@@ -1,6 +1,6 @@
 # iniciativa-via.com — raiz institucional
 
-Raiz canônica de **Dr Lucas HR Almeida** e da **Iniciativa VIA — Vida Integrada e Autônoma**, publicada pelo repositório `LucasHRAlmeida.github.io` (site de usuário do GitHub Pages) sob o domínio próprio `iniciativa-via.com`.
+Raiz canônica de **Dr Lucas HR Almeida** e da **Iniciativa VIA — Vida Integrada e Autônoma**, publicada pelo repositório `LucasHRAlmeida.github.io` (site de usuário do GitHub Pages) sob o domínio próprio `iniciativa-via.com`. Resolve para a landing page "Sala VIA"
 
 Este repositório existe por uma razão estrutural: convenções da web — `robots.txt`, `ai.txt`, `/.well-known/` — só são lidas automaticamente na **raiz do domínio**. Enquanto a raiz respondia 404, todo o portfólio vivia em subcaminho e esses arquivos não tinham efeito. Esta raiz resolve isso e serve de porta de entrada para o [VIA-HUB](https://iniciativa-via.com/via-hub/).
 
