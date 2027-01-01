@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f7f2e7"/>
+<g fill="none" stroke="#0d4a4a" stroke-opacity=".45" stroke-width="2">
+<ellipse cx="930" cy="300" rx="420" ry="262"/><ellipse cx="930" cy="300" rx="350" ry="218"/><ellipse cx="930" cy="300" rx="280" ry="175"/><ellipse cx="930" cy="300" rx="210" ry="131"/><ellipse cx="930" cy="300" rx="140" ry="87"/><ellipse cx="930" cy="300" rx="75" ry="47"/>
+</g>
+<circle cx="930" cy="300" r="14" fill="#c68a2c"/>
+<path d="M700 520 L790 450 L850 480 L920 360 L990 390 L1080 250" fill="none" stroke="#c68a2c" stroke-width="6" stroke-dasharray="2 16" stroke-linecap="round"/>
+<text x="80" y="92" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#126e69">INICIATIVA VIA</text>
+<rect x="80" y="108" width="170" height="5" fill="#c68a2c"/>
+<text x="76" y="220" font-family="Georgia,serif" font-size="94" font-weight="700" fill="#0d4a4a">MANIFESTO</text>
+<text x="80" y="292" font-family="Georgia,serif" font-size="45" fill="#1c2321">O ritmo zero-sum vai acabar</text>
+<text x="80" y="350" font-family="Georgia,serif" font-size="45" fill="#1c2321">com a saúde da civilização</text>
+<text x="80" y="420" font-family="Georgia,serif" font-size="32" fill="#5a645f">Não é muita coisa. É um mapa.</text>
+<rect x="80" y="452" width="540" height="60" rx="30" fill="#0d4a4a"/>
+<text x="112" y="491" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#f7f2e7">Mapas, não rotas · cadência humana</text>
+<text x="80" y="580" font-family="Arial,sans-serif" font-size="22" fill="#5a645f">Dr Lucas HR Almeida · 31.12.2026</text>
+</svg>
