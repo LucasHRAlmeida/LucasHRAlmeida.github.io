@@ -91,7 +91,22 @@ footer{border:1px solid var(--line);border-radius:1rem;padding:1.4rem;background
 <p>Eu não entendia de computação. Mas entendo de linguagem. Gosto de Lacan — e para mim tudo se encaixou. Mas no início, e entre os meus, só para mim: o maluco da IA. E depois — embora tivesse recebido, após a visita do professor que vez ou outra ainda recebe enxurradas de mensagens de madrugada (como esta em que escrevo), um convite para um doutorado direto para levar adiante as ideias —, embora quis o destino que eu visse um lado menos glamuroso, ao final acabei evitando falar no assunto incômodo. Mas segui, esforçando-me para dar forma legível àquilo que ainda acredito: existe um potencial espetacular em jogo. O problema é que é um jogo, e é sobre ele que preciso falar.</p>
 <p>Ouço dizer que é muita coisa para acompanhar. Mas quero, com este manifesto, ser o mais claro possível: <strong>não é muita coisa. É um mapa.</strong></p>
 </section>
-<div class="audio"><p>Áudio do manifesto · 9min30 — não narra a carta acima</p><audio controls preload="metadata" src="manifesto-audio.mp3"></audio></div>
+<div class="audio"><p>Áudio do manifesto · 9min30 — não narra a carta acima</p><audio id="manifesto-audio" controls preload="none"></audio>
+<script>
+document.getElementById('manifesto-audio').addEventListener('play', async function () {
+  if (this.dataset.pronto) return;
+  this.pause();
+  const partes = ['aa','ab','ac','ad','ae','af','ag','ah','ai','aj','ak','al','am'];
+  let b64 = '';
+  for (const parte of partes) b64 += await (await fetch('manifesto-audio.mp3.b64.part' + parte)).text();
+  const bin = atob(b64.trim());
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  this.src = URL.createObjectURL(new Blob([bytes], {type: 'audio/mpeg'}));
+  this.dataset.pronto = '1';
+  this.play();
+}, {once: false});
+</script></div>
 
 <section class="mapa-entrada" aria-label="Mapa de entrada">
 <h2>Não é muita coisa. É um mapa.</h2>
